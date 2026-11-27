@@ -63,6 +63,7 @@ CASUBridge * GetBridge() {
                             geography:static_cast<int>(
              DefaultConfig->UserDebugGeography)
                            privacyURL:DefaultConfig->PrivacyPolicyURL.GetNSString()
+                        consentSyncId:DefaultConfig->ConsentSyncId.GetNSString()
                            controller:Controller];
 
         [Bridge setMetaAdvertiserTrackingEnabled:DefaultConfig->UseAdvertisingId];

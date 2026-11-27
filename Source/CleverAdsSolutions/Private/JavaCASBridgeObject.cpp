@@ -19,6 +19,7 @@
 #define SIG_STRING__VOID "()Ljava/lang/String;"
 #define SIG_VOID__STRING "(Ljava/lang/String;)V"
 #define SIG_VOID__BOOL_INT_STRING "(ZILjava/lang/String;)V"
+#define SIG_VOID__BOOL_INT_STRING_STRING "(ZILjava/lang/String;Ljava/lang/String;)V"
 #define SIG_VOID__STRING_STRING "(Ljava/lang/String;Ljava/lang/String;)V"
 
 FJavaCASBridgeObject::FJavaCASBridgeObject()
@@ -47,7 +48,7 @@ FJavaCASBridgeObject::FJavaCASBridgeObject()
       SetPluginConfig(GetClassMethod("setPluginConfig", SIG_VOID__STRING_STRING)),
       SetTestAdModeForInit(GetClassMethod("setTestAdModeForInit", SIG_VOID__VOID)),
       SetInitializationExtras(GetClassMethod("setInitializationExtras", SIG_VOID__STRING_STRING)),
-      SetConsentFlowEnabled(GetClassMethod("setConsentFlowEnabled", SIG_VOID__BOOL_INT_STRING)),
+      SetConsentFlowEnabled(GetClassMethod("setConsentFlowEnabled", SIG_VOID__BOOL_INT_STRING_STRING)),
       ShowConsentFlow(GetClassMethod("showConsentFlow", SIG_VOID__BOOL)),
       GetImpressionCPM(GetClassMethod("getImpressionCPM", SIG_FLOAT__INT)),
       GetImpressionNetwork(GetClassMethod("getImpressionNetwork", SIG_STRING__INT)),

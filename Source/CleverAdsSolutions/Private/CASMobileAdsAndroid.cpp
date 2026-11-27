@@ -43,7 +43,8 @@ TSharedPtr<FJavaCASBridgeObject> GetBridge() {
         Bridge->CallMethod<void>(
             Bridge->SetConsentFlowEnabled, DefaultConfig->AutoConsentFlow,
             static_cast<int>(DefaultConfig->UserDebugGeography),
-            *Bridge->GetJString(DefaultConfig->PrivacyPolicyURL));
+            *Bridge->GetJString(DefaultConfig->PrivacyPolicyURL),
+            *Bridge->GetJString(DefaultConfig->ConsentSyncId));
 
         Bridge->CallMethod<void>(Bridge->SetAutoloadEnabled, kCASUType_BANNER,
                                  DefaultConfig->AutoloadBannerAds);

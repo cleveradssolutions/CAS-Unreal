@@ -113,6 +113,16 @@ class CLEVERADSSOLUTIONS_API UCASDefaultConfig : public UObject {
     UPROPERTY(Config, EditDefaultsOnly, Category = "Privacy")
     FString PrivacyPolicyURL;
 
+    UPROPERTY(
+        Config,
+        EditDefaultsOnly,
+        Category = "Privacy",
+        meta =
+            (DisplayName = "Consent Sync Id",
+             ToolTip =
+                 "The consent sync ID used to sync the user consent status with the UMP SDK. Must be a UUID string matching ^[0-9a-zA-Z+.=/_-$,{}]{22,150}$ (22-150 characters)."))
+    FString ConsentSyncId;
+
     // MARK: Dependencies
    public:
     UPROPERTY(
