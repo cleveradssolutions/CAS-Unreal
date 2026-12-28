@@ -288,7 +288,6 @@ copy_source_file(_CONFIG_IOS_SOURCE, _CONFIG_IOS_DEST)
 with open(_CONFIG_IOS_DEST, 'r') as file:
     mediation = json.load(file)
     
-adapterNames = {adapter["id"]: adapter["name"] for adapter in mediation["adapters"]}
 
 for solution in mediation['simple']:
     if solution['name'] == 'OptimalAds':
@@ -304,7 +303,8 @@ copy_source_file(_CONFIG_ANDROID_SOURCE, _CONFIG_ANDROID_DEST)
 with open(_CONFIG_ANDROID_DEST, 'r') as file:
     mediation = json.load(file)
     
-adapterNames = {adapter["id"]: adapter["name"] for adapter in mediation["adapters"]}
+# Adapters can share an id (GoogleAds and GoogleAdsLegacy): reversed, so the first one in the list wins.
+adapterNames = {adapter["id"]: adapter["name"] for adapter in reversed(mediation["adapters"])}
 
 for solution in mediation['simple']:
     if solution['name'] == 'OptimalAds':
