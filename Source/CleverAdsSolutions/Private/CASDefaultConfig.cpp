@@ -52,23 +52,23 @@ void UCASDefaultConfig::PostEditChangeProperty(FPropertyChangedEvent &PropertyCh
     } else if (PropertyName == GET_MEMBER_NAME_CHECKED(UCASDefaultConfig, IncludeFamiliesAds)) {
         // Begin Families Ads solution - autogeneration tag
 		if (ConfigPlatformId == 1) {
-			IncludeGoogleAdsNext = IncludeOptimalAds || IncludeFamiliesAds;
-			IncludeLiftoffMonetize = IncludeOptimalAds || IncludeFamiliesAds;
-			IncludeUnityAds = IncludeOptimalAds || IncludeFamiliesAds;
+			IncludeGoogleAds = IncludeOptimalAds || IncludeFamiliesAds;
 			IncludeInMobi = IncludeOptimalAds || IncludeFamiliesAds;
+			IncludeUnityAds = IncludeOptimalAds || IncludeFamiliesAds;
+			IncludeLiftoffMonetize = IncludeOptimalAds || IncludeFamiliesAds;
 			IncludeIronSource = IncludeOptimalAds || IncludeFamiliesAds;
-			IncludeKidoz = IncludeFamiliesAds;
 			IncludeChartboost = IncludeFamiliesAds;
+			IncludeKidoz = IncludeFamiliesAds;
 		} else {
-			IncludeGoogleAdsNext = IncludeOptimalAds || IncludeFamiliesAds;
-			IncludeLiftoffMonetize = IncludeOptimalAds || IncludeFamiliesAds;
-			IncludeUnityAds = IncludeOptimalAds || IncludeFamiliesAds;
+			IncludeGoogleAds = IncludeOptimalAds || IncludeFamiliesAds;
 			IncludeInMobi = IncludeOptimalAds || IncludeFamiliesAds;
+			IncludeUnityAds = IncludeOptimalAds || IncludeFamiliesAds;
+			IncludeLiftoffMonetize = IncludeOptimalAds || IncludeFamiliesAds;
 			IncludeIronSource = IncludeOptimalAds || IncludeFamiliesAds;
 			IncludeYangoAds = IncludeOptimalAds || IncludeFamiliesAds;
 			IncludeMintegral = IncludeOptimalAds || IncludeFamiliesAds;
-			IncludeKidoz = IncludeFamiliesAds;
 			IncludeChartboost = IncludeFamiliesAds;
+			IncludeKidoz = IncludeFamiliesAds;
 		}
         // End Families Ads Solution
 
@@ -80,36 +80,36 @@ void UCASDefaultConfig::PostEditChangeProperty(FPropertyChangedEvent &PropertyCh
     } else if (PropertyName == GET_MEMBER_NAME_CHECKED(UCASDefaultConfig, IncludeOptimalAds)) {
         // Begin Optimal Ads solution  - autogeneration tag
 		if (ConfigPlatformId == 1) {
-			IncludeGoogleAdsNext = IncludeOptimalAds || IncludeFamiliesAds;
-			IncludeLiftoffMonetize = IncludeOptimalAds || IncludeFamiliesAds;
-			IncludeUnityAds = IncludeOptimalAds || IncludeFamiliesAds;
+			IncludeGoogleAds = IncludeOptimalAds || IncludeFamiliesAds;
 			IncludeInMobi = IncludeOptimalAds || IncludeFamiliesAds;
+			IncludeUnityAds = IncludeOptimalAds || IncludeFamiliesAds;
+			IncludeLiftoffMonetize = IncludeOptimalAds || IncludeFamiliesAds;
 			IncludeIronSource = IncludeOptimalAds || IncludeFamiliesAds;
-			IncludeAppLovin = IncludeOptimalAds;
-			IncludeCASExchange = IncludeOptimalAds;
-			IncludeAudienceNetwork = IncludeOptimalAds;
-			IncludeMoloco = IncludeOptimalAds;
-			IncludeYangoAds = IncludeOptimalAds;
 			IncludeBigo = IncludeOptimalAds;
 			IncludeMonetrix = IncludeOptimalAds;
+			IncludeAudienceNetwork = IncludeOptimalAds;
+			IncludeMoloco = IncludeOptimalAds;
+			IncludeAppLovin = IncludeOptimalAds;
+			IncludeCASExchange = IncludeOptimalAds;
+			IncludeYangoAds = IncludeOptimalAds;
+			IncludeYsoNetwork = IncludeOptimalAds;
 			IncludeMintegral = IncludeOptimalAds;
 			IncludePangle = IncludeOptimalAds;
-			IncludeYsoNetwork = IncludeOptimalAds;
 		} else {
-			IncludeGoogleAdsNext = IncludeOptimalAds || IncludeFamiliesAds;
-			IncludeLiftoffMonetize = IncludeOptimalAds || IncludeFamiliesAds;
-			IncludeUnityAds = IncludeOptimalAds || IncludeFamiliesAds;
+			IncludeGoogleAds = IncludeOptimalAds || IncludeFamiliesAds;
 			IncludeInMobi = IncludeOptimalAds || IncludeFamiliesAds;
+			IncludeUnityAds = IncludeOptimalAds || IncludeFamiliesAds;
+			IncludeLiftoffMonetize = IncludeOptimalAds || IncludeFamiliesAds;
 			IncludeIronSource = IncludeOptimalAds || IncludeFamiliesAds;
 			IncludeYangoAds = IncludeOptimalAds || IncludeFamiliesAds;
 			IncludeMintegral = IncludeOptimalAds || IncludeFamiliesAds;
-			IncludeAppLovin = IncludeOptimalAds;
-			IncludeCASExchange = IncludeOptimalAds;
+			IncludeBigo = IncludeOptimalAds;
 			IncludeAudienceNetwork = IncludeOptimalAds;
 			IncludeMoloco = IncludeOptimalAds;
-			IncludeBigo = IncludeOptimalAds;
-			IncludePangle = IncludeOptimalAds;
+			IncludeAppLovin = IncludeOptimalAds;
+			IncludeCASExchange = IncludeOptimalAds;
 			IncludeYsoNetwork = IncludeOptimalAds;
+			IncludePangle = IncludeOptimalAds;
 		}
         // End Optimal Ads solution
 

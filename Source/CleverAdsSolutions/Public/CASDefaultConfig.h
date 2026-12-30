@@ -142,8 +142,8 @@ class CLEVERADSSOLUTIONS_API UCASDefaultConfig : public UObject {
 	UPROPERTY(Config, EditDefaultsOnly, AdvancedDisplay, Category = "Mediation", meta = (DisplayName = "Include GoogleAds/AdMob", EditCondition = "!IncludeOptimalAds && !IncludeFamiliesAds"))
 	bool IncludeGoogleAds = false;
 
-	UPROPERTY(Config, EditDefaultsOnly, AdvancedDisplay, Category = "Mediation", meta = (DisplayName = "Include GoogleAdsNext (beta)", EditCondition = "!IncludeOptimalAds && !IncludeFamiliesAds"))
-	bool IncludeGoogleAdsNext = false;
+	UPROPERTY(Config, EditDefaultsOnly, AdvancedDisplay, Category = "Mediation", meta = (DisplayName = "Include GoogleAdsLegacy/AdMob", ToolTip = "Do not combine with Google Next, use only one of the", EditCondition = "!IncludeOptimalAds && !IncludeFamiliesAds"))
+	bool IncludeGoogleAdsLegacy = false;
 
 	UPROPERTY(Config, EditDefaultsOnly, AdvancedDisplay, Category = "Mediation", meta = (EditCondition = "!IncludeOptimalAds && !IncludeFamiliesAds"))
 	bool IncludeLiftoffMonetize = false;
@@ -156,9 +156,6 @@ class CLEVERADSSOLUTIONS_API UCASDefaultConfig : public UObject {
 
 	UPROPERTY(Config, EditDefaultsOnly, AdvancedDisplay, Category = "Mediation")
 	bool IncludeDTExchange = false;
-
-	UPROPERTY(Config, EditDefaultsOnly, AdvancedDisplay, Category = "Mediation", meta = (EditCondition = "!IncludeFamiliesAds"))
-	bool IncludeKidoz = false;
 
 	UPROPERTY(Config, EditDefaultsOnly, AdvancedDisplay, Category = "Mediation")
 	bool IncludeSuperAwesome = false;
@@ -190,7 +187,7 @@ class CLEVERADSSOLUTIONS_API UCASDefaultConfig : public UObject {
 	UPROPERTY(Config, EditDefaultsOnly, AdvancedDisplay, Category = "Mediation", meta = (ToolTip = "The app must be approved for inclusion"))
 	bool IncludeCrossPromo = false;
 
-	UPROPERTY(Config, EditDefaultsOnly, AdvancedDisplay, Category = "Mediation")
+	UPROPERTY(Config, EditDefaultsOnly, AdvancedDisplay, Category = "Mediation", meta = (ToolTip = "The app must be approved for inclusion"))
 	bool IncludeStartIO = false;
 
 	UPROPERTY(Config, EditDefaultsOnly, AdvancedDisplay, Category = "Mediation", meta = (ToolTip = "The app must be approved for inclusion"))
@@ -199,7 +196,10 @@ class CLEVERADSSOLUTIONS_API UCASDefaultConfig : public UObject {
 	UPROPERTY(Config, EditDefaultsOnly, AdvancedDisplay, Category = "Mediation")
 	bool IncludeOgury = false;
 
-	UPROPERTY(Config, EditDefaultsOnly, AdvancedDisplay, Category = "Mediation")
+	UPROPERTY(Config, EditDefaultsOnly, AdvancedDisplay, Category = "Mediation", meta = (ToolTip = "Do not combine with Prado, use only one of the", EditCondition = "!IncludeFamiliesAds"))
+	bool IncludeKidoz = false;
+
+	UPROPERTY(Config, EditDefaultsOnly, AdvancedDisplay, Category = "Mediation", meta = (ToolTip = "Do not combine with Kidoz, use only one of the"))
 	bool IncludePrado = false;
 
 	UPROPERTY(Config, EditDefaultsOnly, AdvancedDisplay, Category = "Mediation")
@@ -228,6 +228,15 @@ class CLEVERADSSOLUTIONS_API UCASDefaultConfig : public UObject {
 
 	UPROPERTY(Config, EditDefaultsOnly, AdvancedDisplay, Category = "Mediation", meta = (DisplayName = "Include DisplayIO (beta)"))
 	bool IncludeDisplayIO = false;
+
+	UPROPERTY(Config, EditDefaultsOnly, AdvancedDisplay, Category = "Mediation", meta = (DisplayName = "Include BidMachine (beta)"))
+	bool IncludeBidMachine = false;
+
+	UPROPERTY(Config, EditDefaultsOnly, AdvancedDisplay, Category = "Mediation", meta = (DisplayName = "Include Apptimism (beta)"))
+	bool IncludeApptimism = false;
+
+	UPROPERTY(Config, EditDefaultsOnly, AdvancedDisplay, Category = "Mediation", meta = (DisplayName = "Include PangleCSJ (beta)", ToolTip = "Mainland China traffic only. Do not combine with Global Pangle, use only one of the"))
+	bool IncludePangleCSJ = false;
 
     // End Adapters - autogeneration tag
 
